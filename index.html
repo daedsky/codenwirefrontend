@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#fafaf3">
+    <script>
+      try {
+        const theme = localStorage.getItem('code-and-wire-theme')
+        if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme
+      } catch {
+        // The stylesheet can still follow the system preference.
+      }
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <!--page-head-->
+    <title>Code &amp; Wire — Electronics and robotics project guides</title>
+    <meta name="description" content="Build hands-on electronics and robotics projects with Code &amp; Wire.">
+    <!--/page-head-->
+  </head>
+  <body>
+    <div id="app"><!--page-html--></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
